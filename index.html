@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rajmudra Fitness Club | Premium Health Club & Gym</title>
+    <!-- Meta tags for SEO -->
+    <meta name="description" content="Welcome to Rajmudra Fitness Club, the premium health club offering state-of-the-art gym equipment, yoga & zumba, sports therapy, and a healthy cafeteria. Own a franchise or fuel up with RFC supplements.">
+    
+    <!-- Google Fonts: Cinzel for Royal Headings, Outfit for Modern Body Text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Core CSS Style Sheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="splash-active">
+
+    <!-- Splash Screen Intro -->
+    <div id="splash-screen" class="splash-screen">
+        <div class="splash-content">
+            <span class="splash-sub">GET READY FOR ROYALTY</span>
+            <h1 class="splash-title">WELCOME TO</h1>
+            <h2 class="splash-subtitle">RAJMUDRA FITNESS CLUB</h2>
+            <div class="splash-loader-bar">
+                <div class="splash-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header & Navigation Bar -->
+    <header class="navbar-header">
+        <nav class="navbar" id="navbar">
+            <div class="nav-left">
+                <a href="#home" class="logo-wrapper">
+                    <img src="assets/rajmudra_logo.jpg" alt="Rajmudra Fitness Club Logo" class="logo-img" id="nav-logo">
+                    <span class="brand-text">RAJMUDRA <span class="brand-subtext">FITNESS CLUB</span></span>
+                </a>
+            </div>
+
+            <!-- Hamburger menu for mobile -->
+            <button class="mobile-nav-toggle" aria-label="Toggle navigation menu" id="mobile-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <div class="nav-right" id="nav-links">
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-item active-link">Home</a></li>
+                    
+                    <!-- Exclusive Dropdown (Superscript RFC) -->
+                    <li class="nav-dropdown-wrapper">
+                        <a href="#exclusive" class="nav-item dropdown-trigger">
+                            Exclusive<sup class="rfc-sup">RFC</sup> <i class="fa-solid fa-chevron-down drop-icon"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a href="gym_floor.html"><i class="fa-solid fa-dumbbell"></i> Gym Area</a></li>
+                            <li><a href="cafeteria.html"><i class="fa-solid fa-mug-hot"></i> RFC Cafeteria</a></li>
+                            <li><a href="yoga_zumba.html"><i class="fa-solid fa-spa"></i> Yoga & Zumba</a></li>
+                            <li><a href="therapy.html"><i class="fa-solid fa-hand-holding-medical"></i> Therapy Room</a></li>
+                        </ul>
+                    </li>
+                    
+                    <!-- Own Franchise Dropdown -->
+                    <li class="nav-dropdown-wrapper">
+                        <a href="#franchise" class="nav-item dropdown-trigger">
+                            Own Franchise <i class="fa-solid fa-chevron-down drop-icon"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#franchise" data-scroll="franchise-dharashiv"><i class="fa-solid fa-location-dot"></i> Dharashiv</a></li>
+                            <li><a href="#franchise" data-scroll="franchise-paranda"><i class="fa-solid fa-location-dot"></i> Paranda</a></li>
+                            <li><a href="#franchise" data-scroll="franchise-tuljapur"><i class="fa-solid fa-location-dot"></i> Tuljapur</a></li>
+                            <li><a href="#franchise" data-scroll="franchise-inquiry" class="cta-dropdown-item"><i class="fa-solid fa-map-pin"></i> Next to your town...</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li><a href="#supplements" class="nav-item">Supplements</a></li>
+                    <li><a href="#about" class="nav-item">About</a></li>
+                </ul>
+                
+                <!-- Profile Section -->
+                <div class="profile-container" id="profile-trigger" title="View Profile">
+                    <div class="profile-avatar">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=100&h=100" alt="User Profile Image">
+                        <span class="status-indicator"></span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Floating Cart Pill -->
+    <div class="floating-cart" id="floating-cart" title="View Cart">
+        <i class="fa-solid fa-shopping-bag"></i>
+        <span class="cart-badge" id="cart-count">0</span>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero-section" id="home">
+            <div class="hero-bg-overlay"></div>
+            <div class="hero-content">
+                <span class="hero-badge animate-fade">THE ROYAL ROAD TO FITNESS</span>
+                <div class="sanskrit-motto animate-fade">
+                    <p class="sanskrit-verse">प्रतिपच्चन्द्रलेखेव वर्धिष्णुर्विश्ववन्दिता। शाहसूनोः शिवस्यैषा मुद्रा भद्राय राजते॥</p>
+                    <span class="verse-translation">"Ever-growing like the crescent moon, worshipped by the world, this royal seal of Shivaji, son of Shahaji, shines for the welfare of all."</span>
+                </div>
+                <h1 class="hero-title animate-slide-up">FORGE YOUR <span class="text-gold">ROYAL LEGACY</span></h1>
+                <p class="hero-subtitle animate-fade">Experience elite personal coaching, world-class rehabilitation, and custom-designed nutrition at Maharashtra's premium health club.</p>
+                <div class="hero-ctas">
+                    <a href="#exclusive" class="btn btn-primary">EXPLORE PRIVILEGES</a>
+                    <a href="#franchise" class="btn btn-secondary">PARTNER WITH US</a>
+                </div>
+            </div>
+            
+            <!-- Quick Info Bar -->
+            <div class="quick-info-bar">
+                <div class="info-item">
+                    <span class="info-number counter" data-target="5000">0</span><span class="info-plus">+</span>
+                    <span class="info-label">Active Warriors</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-number counter" data-target="12">0</span><span class="info-plus">+</span>
+                    <span class="info-label">Expert Trainers</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-number counter" data-target="4">0</span><span class="info-plus">K</span>
+                    <span class="info-label">Sq. Ft. Luxury space</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-number counter" data-target="4">0</span><span class="info-plus">/4</span>
+                    <span class="info-label">Exclusive Zones</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Exclusive Section -->
+        <section class="exclusive-section" id="exclusive">
+            <div class="section-header">
+                <span class="section-tag">EXCLUSIVE PRIVILEGES</span>
+                <h2 class="section-title">THE FOUR RFC PILLARS</h2>
+                <div class="title-divider">
+                    <span class="divider-line"></span>
+                    <i class="fa-solid fa-crown divider-icon"></i>
+                    <span class="divider-line"></span>
+                </div>
+                <p class="section-desc">We offer more than just workouts. Discover our premium facilities curated to elevate your physical well-being, nutrition, and recovery.</p>
+            </div>
+
+            <div class="exclusive-grid">
+                <!-- Gym Floor Card -->
+                <div class="exclusive-card card-gym scroll-reveal" data-subpage="gym_floor.html">
+                    <div class="card-img-wrapper">
+                        <img src="assets/gym_floor.png" alt="State of the art gym area" class="card-img">
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-badge-top">RFC ZONE 01</span>
+                        <h3 class="card-heading">Gym Area</h3>
+                        <p class="card-text">Train with biomechanically optimized gold-standard machinery, free weights, and athletic strength rigs.</p>
+                        <a href="gym_floor.html" class="btn btn-card-link">
+                            Explore Zone <i class="fa-solid fa-arrow-right-long"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Cafeteria Card -->
+                <div class="exclusive-card card-cafeteria scroll-reveal" data-subpage="cafeteria.html">
+                    <div class="card-img-wrapper">
+                        <img src="assets/cafeteria.png" alt="Luxury Healthy Cafeteria" class="card-img">
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-badge-top">RFC ZONE 02</span>
+                        <h3 class="card-heading">RFC Cafeteria</h3>
+                        <p class="card-text">Fuel your body post-workout with designer protein shakes, cold-pressed juices, and chef-curated macro bowls.</p>
+                        <a href="cafeteria.html" class="btn btn-card-link">
+                            Explore Zone <i class="fa-solid fa-arrow-right-long"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Yoga & Zumba Card -->
+                <div class="exclusive-card card-yoga scroll-reveal" data-subpage="yoga_zumba.html">
+                    <div class="card-img-wrapper">
+                        <img src="assets/yoga_zumba.png" alt="Yoga and Zumba Studio" class="card-img">
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-badge-top">RFC ZONE 03</span>
+                        <h3 class="card-heading">Yoga & Zumba</h3>
+                        <p class="card-text">Find your inner peace in mindful yoga flows, or boost your cardiovascular endurance in electric Zumba sessions.</p>
+                        <a href="yoga_zumba.html" class="btn btn-card-link">
+                            Explore Zone <i class="fa-solid fa-arrow-right-long"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Therapy Room Card -->
+                <div class="exclusive-card card-therapy scroll-reveal" data-subpage="therapy.html">
+                    <div class="card-img-wrapper">
+                        <img src="assets/therapy_room.png" alt="Sports recovery and therapy room" class="card-img">
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-badge-top">RFC ZONE 04</span>
+                        <h3 class="card-heading">Therapy Room</h3>
+                        <p class="card-text">Recover like a professional athlete. Sports massages, percussion therapy, and personalized rehabilitation programs.</p>
+                        <a href="therapy.html" class="btn btn-card-link">
+                            Explore Zone <i class="fa-solid fa-arrow-right-long"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Franchise Section -->
+        <section class="franchise-section" id="franchise">
+            <div class="franchise-overlay-bg"></div>
+            <div class="section-header">
+                <span class="section-tag text-gold">BUSINESS OPPORTUNITY</span>
+                <h2 class="section-title">OWN A FRANCHISE</h2>
+                <div class="title-divider">
+                    <span class="divider-line gold"></span>
+                    <i class="fa-solid fa-handshake divider-icon gold"></i>
+                    <span class="divider-line gold"></span>
+                </div>
+                <p class="section-desc">Join Maharashtra's fastest-growing premium fitness brand. Build a profitable empire backed by our marketing, operations, and trainers.</p>
+            </div>
+
+            <!-- Existing Locations -->
+            <div class="locations-grid">
+                <div class="location-card scroll-reveal" id="franchise-dharashiv">
+                    <div class="location-hdr">
+                        <i class="fa-solid fa-location-dot location-pin"></i>
+                        <h3>Dharashiv Branch</h3>
+                    </div>
+                    <p class="location-detail">Our massive flagship club with over 12,000 sq. ft. of floor space, comprehensive strength areas, and all 4 RFC premium zones.</p>
+                    <span class="location-status active-status"><i class="fa-solid fa-circle-check"></i> Operating</span>
+                </div>
+                <div class="location-card scroll-reveal" id="franchise-paranda">
+                    <div class="location-hdr">
+                        <i class="fa-solid fa-location-dot location-pin"></i>
+                        <h3>Paranda Branch</h3>
+                    </div>
+                    <p class="location-detail">A power-focused facility containing heavy lift zones, certified personal coaching, and a recovery lounge.</p>
+                    <span class="location-status active-status"><i class="fa-solid fa-circle-check"></i> Operating</span>
+                </div>
+                <div class="location-card scroll-reveal" id="franchise-tuljapur">
+                    <div class="location-hdr">
+                        <i class="fa-solid fa-location-dot location-pin"></i>
+                        <h3>Tuljapur Branch</h3>
+                    </div>
+                    <p class="location-detail">Located in the holy town, this branch blends cardio zones, functional turf training, and a healthy cafeteria.</p>
+                    <span class="location-status active-status"><i class="fa-solid fa-circle-check"></i> Operating</span>
+                </div>
+                <div class="location-card franchise-cta-card scroll-reveal" id="franchise-inquiry">
+                    <div class="location-hdr">
+                        <i class="fa-solid fa-wand-magic-sparkles location-pin text-gold"></i>
+                        <h3>Next To Your Town...</h3>
+                    </div>
+                    <p class="location-detail">Are you ready to bring the Royal Standard of Rajmudra Fitness Club to your neighborhood? Let's discuss expansion options.</p>
+                    <button class="btn btn-primary btn-sm open-franchise-form">INQUIRE NOW</button>
+                </div>
+            </div>
+
+            <!-- Google Maps Location Embed -->
+            <div class="franchise-map-container scroll-reveal">
+                <div class="map-header">
+                    <h3><i class="fa-solid fa-map-location-dot text-gold"></i> OUR FLAGSHIP HUB LOCATION</h3>
+                    <p class="map-subtitle">Visit our state-of-the-art flagship club and experience the Rajmudra Royal standard.</p>
+                </div>
+                <div class="map-iframe-wrapper">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3791.4398188177435!2d76.0353112!3d18.1887372!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc5a0222a0a2df3%3A0x7d63cdca11a764d0!2sOsmanabad%2C%20Maharashtra%20413501!5e0!3m2!1sen!2sin!4v1718872080000!5m2!1sen!2sin" 
+                        width="100%" 
+                        height="400" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+
+        <!-- Supplement Store Section -->
+        <section class="supplement-section" id="supplements">
+            <div class="section-header">
+                <span class="section-tag">ELITE NUTRITION</span>
+                <h2 class="section-title">RFC SUPPLEMENT STORE</h2>
+                <div class="title-divider">
+                    <span class="divider-line"></span>
+                    <i class="fa-solid fa-bottle-droplet divider-icon"></i>
+                    <span class="divider-line"></span>
+                </div>
+                <p class="section-desc">Fuel your ambitions. Authenticity guaranteed products vetted by RFC's nutritionists to optimize muscle growth and recovery.</p>
+            </div>
+
+            <div class="supplements-grid">
+                <!-- Product 1 -->
+                <div class="product-card scroll-reveal">
+                    <div class="product-badge">HOT</div>
+                    <div class="product-img-wrapper">
+                        <!-- Custom beautiful SVG representation of supplement tub to avoid standard placeholders -->
+                        <svg class="product-svg" viewBox="0 0 100 120" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="25" y="20" width="50" height="90" rx="10" fill="#1e1e24" stroke="#d4af37" stroke-width="2"/>
+                            <rect x="30" y="10" width="40" height="12" rx="3" fill="#d4af37"/>
+                            <rect x="27" y="40" width="46" height="40" fill="#8a1a1a"/>
+                            <text x="50" y="55" font-family="'Cinzel', serif" font-size="8" fill="#ffffff" text-anchor="middle" font-weight="bold">RFC</text>
+                            <text x="50" y="68" font-family="'Outfit', sans-serif" font-size="6" fill="#d4af37" text-anchor="middle">WHEY GOLD</text>
+                            <circle cx="50" cy="95" r="8" fill="#d4af37" opacity="0.2"/>
+                            <path d="M 47 95 L 53 95 M 50 92 L 50 98" stroke="#d4af37" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+                    <div class="product-info">
+                        <div class="prod-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span>(128 reviews)</span>
+                        </div>
+                        <h3 class="product-title">RFC Iso-Whey Gold</h3>
+                        <p class="product-flavor">Double Chocolate | 2 kg (4.4 lbs)</p>
+                        <div class="product-footer">
+                            <span class="product-price">₹6,499</span>
+                            <button class="btn btn-add-cart" data-product="RFC Iso-Whey Gold" data-price="6499">Add <i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card scroll-reveal">
+                    <div class="product-img-wrapper">
+                        <svg class="product-svg" viewBox="0 0 100 120" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="28" y="25" width="44" height="85" rx="8" fill="#1e1e24" stroke="#d4af37" stroke-width="2"/>
+                            <rect x="33" y="15" width="34" height="12" rx="3" fill="#d4af37"/>
+                            <rect x="30" y="45" width="40" height="35" fill="#8a1a1a"/>
+                            <text x="50" y="58" font-family="'Cinzel', serif" font-size="8" fill="#ffffff" text-anchor="middle" font-weight="bold">RFC</text>
+                            <text x="50" y="70" font-family="'Outfit', sans-serif" font-size="5" fill="#d4af37" text-anchor="middle">PRE-WORKOUT</text>
+                            <polygon points="50,88 53,94 47,94" fill="#d4af37"/>
+                            <polygon points="50,100 47,94 53,94" fill="#d4af37"/>
+                        </svg>
+                    </div>
+                    <div class="product-info">
+                        <div class="prod-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                            <span>(94 reviews)</span>
+                        </div>
+                        <h3 class="product-title">RFC Pre-Workout Ignite</h3>
+                        <p class="product-flavor">Royal Punch | 300g (30 Servings)</p>
+                        <div class="product-footer">
+                            <span class="product-price">₹2,799</span>
+                            <button class="btn btn-add-cart" data-product="RFC Pre-Workout Ignite" data-price="2799">Add <i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card scroll-reveal">
+                    <div class="product-img-wrapper">
+                        <svg class="product-svg" viewBox="0 0 100 120" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="28" y="25" width="44" height="85" rx="8" fill="#1e1e24" stroke="#d4af37" stroke-width="2"/>
+                            <rect x="33" y="15" width="34" height="12" rx="3" fill="#3a6073"/>
+                            <rect x="30" y="45" width="40" height="35" fill="#16a085"/>
+                            <text x="50" y="58" font-family="'Cinzel', serif" font-size="8" fill="#ffffff" text-anchor="middle" font-weight="bold">RFC</text>
+                            <text x="50" y="70" font-family="'Outfit', sans-serif" font-size="6" fill="#16a085" text-anchor="middle">BCAA 8:1:1</text>
+                            <path d="M 45 93 L 55 93 L 50 100 Z" fill="#16a085"/>
+                        </svg>
+                    </div>
+                    <div class="product-info">
+                        <div class="prod-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span>(73 reviews)</span>
+                        </div>
+                        <h3 class="product-title">RFC BCAA Recovery 8:1:1</h3>
+                        <p class="product-flavor">Watermelon Rush | 250g</p>
+                        <div class="product-footer">
+                            <span class="product-price">₹1,999</span>
+                            <button class="btn btn-add-cart" data-product="RFC BCAA Recovery" data-price="1999">Add <i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card scroll-reveal">
+                    <div class="product-img-wrapper">
+                        <svg class="product-svg" viewBox="0 0 100 120" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="32" y="30" width="36" height="75" rx="12" fill="#1e1e24" stroke="#d4af37" stroke-width="2"/>
+                            <rect x="38" y="20" width="24" height="12" rx="3" fill="#d4af37"/>
+                            <rect x="34" y="48" width="32" height="30" fill="#e67e22"/>
+                            <text x="50" y="60" font-family="'Cinzel', serif" font-size="8" fill="#ffffff" text-anchor="middle" font-weight="bold">RFC</text>
+                            <text x="50" y="70" font-family="'Outfit', sans-serif" font-size="5" fill="#ffffff" text-anchor="middle">OMEGA 3</text>
+                            <ellipse cx="50" cy="92" rx="10" ry="5" fill="#f1c40f"/>
+                        </svg>
+                    </div>
+                    <div class="product-info">
+                        <div class="prod-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <span>(52 reviews)</span>
+                        </div>
+                        <h3 class="product-title">RFC Triple Strength Omega-3</h3>
+                        <p class="product-flavor">High EPA/DHA | 90 Enteric Softgels</p>
+                        <div class="product-footer">
+                            <span class="product-price">₹1,199</span>
+                            <button class="btn btn-add-cart" data-product="RFC Omega-3 Fish Oil" data-price="1199">Add <i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about-section" id="about">
+            <div class="about-container">
+                <div class="about-text-column scroll-reveal">
+                    <span class="section-tag text-gold">OUR STORY</span>
+                    <h2 class="about-heading">RAJMUDRA FITNESS</h2>
+                    <p class="about-intro">Founded in the historic lands of Maharashtra, Rajmudra Fitness Club was born with the philosophy of developing the strength of a warrior paired with modern sport science.</p>
+                    <p class="about-para">We believe that real health goes beyond simple bodybuilding. True fitness integrates strength, flexibility, cognitive recovery, and custom nutrition. Our facilities are designed to deliver premium services to individuals who take their physical self-improvement seriously.</p>
+                    
+                    <div class="trainer-highlight">
+                        <div class="trainer-badge">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <div class="trainer-details">
+                            <h4>Coach Raj (Head Trainer & Founder)</h4>
+                            <p>Certified ACSM Personal Trainer & K11 Sports Nutritionist with 12+ years of transformation training history.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-stats-column scroll-reveal">
+                    <div class="amenity-grid">
+                        <div class="amenity-card">
+                            <i class="fa-solid fa-medal amenity-icon"></i>
+                            <h5>Gold Standards</h5>
+                            <p>Sourced machinery tailored to proper range-of-motion biometrics.</p>
+                        </div>
+                        <div class="amenity-card">
+                            <i class="fa-solid fa-clipboard-list amenity-icon"></i>
+                            <h5>Custom Routines</h5>
+                            <p>Every member gets bespoke digital workout routines and macro splits.</p>
+                        </div>
+                        <div class="amenity-card">
+                            <i class="fa-solid fa-clock amenity-icon"></i>
+                            <h5>Flexible Timing</h5>
+                            <p>Open 5:00 AM - 10:30 PM with personalized batch management.</p>
+                        </div>
+                        <div class="amenity-card">
+                            <i class="fa-solid fa-heart-pulse amenity-icon"></i>
+                            <h5>Holistic Health</h5>
+                            <p>Integration of sports massage therapists and custom health dining under one roof.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <div class="logo-wrapper">
+                    <img src="assets/rajmudra_logo.jpg" alt="Rajmudra Fitness Club Logo" class="logo-img">
+                    <span class="brand-text">RAJMUDRA <span class="brand-subtext text-gold">FITNESS</span></span>
+                </div>
+                <p class="footer-moto">Forge your physique. Elevate your recovery. Fuel your body with the RFC Royal Standard.</p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/rajmudrafitnessclub?igsh=cHViMGh3cWlyczNx" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="https://wa.me/919028447346" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Quick Navigation</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#exclusive">Exclusive Privileges</a></li>
+                    <li><a href="#franchise">Own Franchise</a></li>
+                    <li><a href="#supplements">Supplement Store</a></li>
+                    <li><a href="#about">About Our Club</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Exclusive Zones</h4>
+                <ul>
+                    <li><a href="gym_floor.html">Gym & Rigs Area</a></li>
+                    <li><a href="cafeteria.html">RFC Cafeteria</a></li>
+                    <li><a href="yoga_zumba.html">Yoga & Zumba Studio</a></li>
+                    <li><a href="therapy.html">Sports Therapy Room</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4>Club Locations</h4>
+                <p><i class="fa-solid fa-location-dot"></i> <strong>Dharashiv Branch:</strong> RFC Towers, Main Road.</p>
+                <p><i class="fa-solid fa-location-dot"></i> <strong>Paranda Branch:</strong> Shivaji Chowk Complex.</p>
+                <p><i class="fa-solid fa-location-dot"></i> <strong>Tuljapur Branch:</strong> Next to bypass junction.</p>
+                <p><i class="fa-solid fa-envelope"></i> contact@rajmudrafitness.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Rajmudra Fitness Club. All Rights Reserved. Built for high-performance warriors.</p>
+        </div>
+    </footer>
+
+    <!-- Profile Sliding Drawer Overlay -->
+    <div class="profile-drawer-overlay" id="profile-drawer-overlay"></div>
+    <div class="profile-drawer" id="profile-drawer">
+        <div class="drawer-header">
+            <h3 id="drawer-title">Royal Member Profile</h3>
+            <button class="close-drawer" id="close-profile-drawer" aria-label="Close profile"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        
+        <div class="drawer-content" id="drawer-content-area">
+            <!-- Dynamically populated via JS -->
+        </div>
+    </div>
+
+    <!-- Franchise Inquiry Modal -->
+    <div class="modal-overlay" id="franchise-modal-overlay"></div>
+    <div class="modal" id="franchise-modal">
+        <button class="close-modal" id="close-franchise-modal"><i class="fa-solid fa-xmark"></i></button>
+        <div class="modal-body">
+            <h3 class="modal-title">OWN A FRANCHISE INQUIRY</h3>
+            <p class="modal-sub">Bring the ultimate fitness club to your town. Please fill out the form and our expansion team will contact you within 24 hours.</p>
+            
+            <form id="franchise-form">
+                <div class="form-group">
+                    <label for="f-name">Full Name</label>
+                    <input type="text" id="f-name" class="form-control" placeholder="Enter your full name" required>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="f-email">Email Address</label>
+                        <input type="email" id="f-email" class="form-control" placeholder="name@domain.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="f-phone">Phone Number</label>
+                        <input type="tel" id="f-phone" class="form-control" placeholder="+91 XXXXX XXXXX" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="f-location">Proposed Location / Town</label>
+                    <select id="f-location" class="form-control" required>
+                        <option value="" disabled selected>Select location</option>
+                        <option value="Dharashiv">Dharashiv</option>
+                        <option value="Paranda">Paranda</option>
+                        <option value="Tuljapur">Tuljapur</option>
+                        <option value="Omerga">Omerga</option>
+                        <option value="Latur">Latur</option>
+                        <option value="Kalam">Kalam</option>
+                        <option value="Next to your town">Next to your town...</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="f-investment">Budget/Investment Range</label>
+                    <select id="f-investment" class="form-control" required>
+                        <option value="" disabled selected>Select investment range</option>
+                        <option value="20-30 Lakhs">₹20 - ₹30 Lakhs</option>
+                        <option value="30-50 Lakhs">₹30 - ₹50 Lakhs</option>
+                        <option value="50 Lakhs+">₹50 Lakhs + (Premium Club)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="f-message">Brief Experience / Message</label>
+                    <textarea id="f-message" class="form-control" rows="3" placeholder="Tell us about your background or commercial space details..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">SUBMIT FRANCHISE REQUEST</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Exclusive Zone Detail Modal -->
+    <div class="modal-overlay" id="zone-modal-overlay"></div>
+    <div class="modal" id="zone-modal">
+        <button class="close-modal" id="close-zone-modal"><i class="fa-solid fa-xmark"></i></button>
+        <div class="modal-body" id="zone-modal-content">
+            <!-- Dynamically populated via JS -->
+        </div>
+    </div>
+
+    <!-- Dynamic Alert Toast -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <!-- App Script -->
+    <script src="app.js"></script>
+</body>
+</html>
